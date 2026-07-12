@@ -1,0 +1,117 @@
+.navbar {
+  position: sticky;
+  top: 20px;
+  z-index: 1000;
+  width: 92%;
+  height: 70px;
+  margin: 20px auto;
+  background: rgba(11, 11, 17, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--accent-purple), var(--accent-orchid));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navLinks li {
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  padding: 6px 0;
+}
+
+.navLinks li::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, var(--accent-purple), var(--accent-orchid));
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.navLinks li:hover::after,
+.navLinks li.active::after {
+  width: 100%;
+}
+
+.navLinks li:hover,
+.navLinks li.active {
+  color: var(--text-primary);
+  text-shadow: 0 0 8px rgba(139, 92, 246, 0.3);
+}
+
+.cvBtn {
+  padding: 10px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.2), rgba(168, 85, 247, 0.2));
+  color: var(--text-primary);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(4px);
+}
+
+.cvBtn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, var(--accent-purple), var(--accent-orchid));
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+  border-color: transparent;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+    height: 65px;
+    width: 95%;
+  }
+
+  .navLinks {
+    display: none; /* Can build toggle or simplify */
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .cvBtn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}

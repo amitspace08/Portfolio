@@ -1,0 +1,14 @@
+.wrapper {
+  width: 92%;
+  margin: 120px auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+@media (max-width: 900px) {
+  .wrapper {
+    flex-direction: column;
+    gap: 40px;
+  }
+}

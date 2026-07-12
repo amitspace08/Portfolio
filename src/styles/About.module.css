@@ -1,0 +1,128 @@
+.about {
+  width: 92%;
+  margin: 120px auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.left {
+  flex: 1;
+  padding-right: 40px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.right {
+  flex: 1.2;
+  width: 100%;
+}
+
+.left h2 {
+  color: var(--text-primary);
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.left span {
+  color: var(--accent-purple);
+}
+
+.description {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.card {
+  margin-top: 25px;
+  padding: 22px 26px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  border-color: var(--border-hover);
+  box-shadow: 0 15px 40px rgba(139, 92, 246, 0.1);
+  transform: translateY(-2px);
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.info:last-of-type {
+  margin-bottom: 22px;
+}
+
+.icon {
+  color: var(--accent-purple);
+  font-size: 16px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background: rgba(139, 92, 246, 0.08);
+  border: 1px solid rgba(139, 92, 246, 0.12);
+  flex-shrink: 0;
+}
+
+.info h4 {
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 2px;
+}
+
+.info p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 11px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(168, 85, 247, 0.1));
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, var(--accent-purple), var(--accent-orchid));
+  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.3);
+  border-color: transparent;
+  transform: translateY(-2px);
+}
+
+/* Responsive about */
+@media (max-width: 992px) {
+  .about {
+    flex-direction: column;
+    gap: 60px;
+    align-items: flex-start;
+  }
+
+  .left, .right {
+    width: 100%;
+    flex: none;
+    padding-right: 0;
+    border-right: none;
+  }
+}

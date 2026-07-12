@@ -1,0 +1,178 @@
+.skills {
+  width: 100%;
+}
+
+.skills h2 {
+  color: var(--text-primary);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  letter-spacing: -0.5px;
+}
+
+.skills span {
+  color: var(--accent-purple);
+}
+
+.category {
+  margin-bottom: 24px;
+}
+
+.category h3 {
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(85px, 1fr));
+  gap: 10px;
+}
+
+.card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  height: 85px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  padding: 8px;
+}
+
+.card svg {
+  font-size: 26px;
+  margin-bottom: 6px;
+  transition: transform 0.3s ease;
+}
+
+.card p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Base icon colors */
+.html { color: #E34F26; }
+.css { color: #1572B6; }
+.js { color: #F7DF1E; }
+.react { color: #61DAFB; }
+.tailwind { color: #38BDF8; }
+.node { color: #339933; }
+.express { color: #ffffff; }
+.mongo { color: #47A248; }
+.firebase { color: #FFCA28; }
+.mysql { color: #4479A1; }
+.git { color: #F05032; }
+.github { color: #ffffff; }
+.vscode { color: #007ACC; }
+.postman { color: #FF6C37; }
+.figma { color: #F24E1E; }
+
+/* Interactive Hover effects with custom brand color glows */
+.card:hover svg {
+  transform: translateY(-4px) scale(1.1);
+}
+
+.card:hover p {
+  color: var(--text-primary);
+}
+
+.card:hover:has(.html) {
+  border-color: #E34F26;
+  box-shadow: 0 0 20px rgba(227, 79, 38, 0.25);
+  background: rgba(227, 79, 38, 0.03);
+}
+
+.card:hover:has(.css) {
+  border-color: #1572B6;
+  box-shadow: 0 0 20px rgba(21, 114, 182, 0.25);
+  background: rgba(21, 114, 182, 0.03);
+}
+
+.card:hover:has(.js) {
+  border-color: #F7DF1E;
+  box-shadow: 0 0 20px rgba(247, 223, 30, 0.2);
+  background: rgba(247, 223, 30, 0.02);
+}
+
+.card:hover:has(.react) {
+  border-color: #61DAFB;
+  box-shadow: 0 0 20px rgba(97, 218, 251, 0.25);
+  background: rgba(97, 218, 251, 0.03);
+}
+
+.card:hover:has(.tailwind) {
+  border-color: #38BDF8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+  background: rgba(56, 189, 248, 0.03);
+}
+
+.card:hover:has(.node) {
+  border-color: #339933;
+  box-shadow: 0 0 20px rgba(51, 153, 51, 0.25);
+  background: rgba(51, 153, 51, 0.03);
+}
+
+.card:hover:has(.express) {
+  border-color: #ffffff;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.card:hover:has(.mongo) {
+  border-color: #47A248;
+  box-shadow: 0 0 20px rgba(71, 162, 72, 0.25);
+  background: rgba(71, 162, 72, 0.03);
+}
+
+.card:hover:has(.firebase) {
+  border-color: #FFCA28;
+  box-shadow: 0 0 20px rgba(255, 202, 40, 0.25);
+  background: rgba(255, 202, 40, 0.03);
+}
+
+.card:hover:has(.mysql) {
+  border-color: #4479A1;
+  box-shadow: 0 0 20px rgba(68, 121, 161, 0.25);
+  background: rgba(68, 121, 161, 0.03);
+}
+
+.card:hover:has(.git) {
+  border-color: #F05032;
+  box-shadow: 0 0 20px rgba(240, 80, 50, 0.25);
+  background: rgba(240, 80, 50, 0.03);
+}
+
+.card:hover:has(.github) {
+  border-color: #ffffff;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.card:hover:has(.vscode) {
+  border-color: #007ACC;
+  box-shadow: 0 0 20px rgba(0, 122, 204, 0.25);
+  background: rgba(0, 122, 204, 0.03);
+}
+
+.card:hover:has(.postman) {
+  border-color: #FF6C37;
+  box-shadow: 0 0 20px rgba(255, 108, 55, 0.25);
+  background: rgba(255, 108, 55, 0.03);
+}
+
+.card:hover:has(.figma) {
+  border-color: #F24E1E;
+  box-shadow: 0 0 20px rgba(242, 78, 30, 0.25);
+  background: rgba(242, 78, 30, 0.03);
+}
