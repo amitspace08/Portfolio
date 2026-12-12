@@ -11,7 +11,7 @@ function Footer() {
       </div>
 
       <p>
-        © 2025 Amit Kumar. All rights reserved.
+        © {new Date().getFullYear()} Amit Kumar. All rights reserved.
       </p>
 
       <button

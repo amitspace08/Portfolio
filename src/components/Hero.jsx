@@ -28,12 +28,12 @@ function Hero() {
           <span>Amit</span> Kumar
         </h1>
 
-        <h2>Full Stack Developer</h2>
+        <h2>Full-Stack Developer · AI/ML Engineer</h2>
 
         <p className={styles.desc}>
-          I build modern, responsive and user-friendly web
-          applications with a focus on performance and
-          beautiful UI.
+          Electronics and Communication Engineering undergraduate at NIT Delhi,
+          building full-stack applications and AI/ML-powered solutions with
+          React, Node.js, FastAPI, and MongoDB.
         </p>
 
         <div className={styles.buttons}>

@@ -20,15 +20,6 @@ function Navbar({ activeSection }) {
     }
   };
 
-  const handleDownloadCV = () => {
-    const link = document.createElement("a");
-    link.href = "/cv.pdf";
-    link.download = "Amit_Kumar_Resume.pdf";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
-
   return (
     <nav className={styles.navbar}>
       <div 
@@ -50,12 +41,13 @@ function Navbar({ activeSection }) {
         ))}
       </ul>
 
-      <button 
+      <a
         className={styles.cvBtn}
-        onClick={handleDownloadCV}
+        href={`${import.meta.env.BASE_URL}Amit_Kumar_Resume.pdf`}
+        download="Amit_Kumar_Resume.pdf"
       >
         ↓ Download CV
-      </button>
+      </a>
     </nav>
   );
 }

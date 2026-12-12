@@ -37,7 +37,7 @@
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
   border-radius: 12px;
-  height: 85px;
+  min-height: 48px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -56,9 +56,10 @@
 
 .card p {
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
   transition: color 0.3s ease;
+  margin: 0;
 }
 
 /* Base icon colors */

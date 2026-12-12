@@ -7,11 +7,13 @@ import Project from "./components/Project";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Admin from "./components/Admin";
 
 function App() {
   const [activeSection, setActiveSection] = useState("home");
 
   useEffect(() => {
+    if (window.location.pathname.replace(/\/$/, "") === "/admin") return;
     const sections = ["home", "about", "projects", "experience", "contact"];
     
     const handleScroll = () => {
@@ -36,6 +38,10 @@ function App() {
     
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  if (window.location.pathname.replace(/\/$/, "") === "/admin") {
+    return <Admin />;
+  }
 
   return (
     <>

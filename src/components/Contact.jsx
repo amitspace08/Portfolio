@@ -8,11 +8,12 @@ import {
   FaInstagram,
   FaTrophy,
 } from "react-icons/fa";
+import { submitMessage } from "../lib/supabase";
 
 function Contact() {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitStatus, setSubmitStatus] = useState(null); // 'success' or null
+  const [submitStatus, setSubmitStatus] = useState(null);
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -25,27 +26,13 @@ function Contact() {
     setIsSubmitting(true);
     
     try {
-      const formDataToSend = new FormData();
-      formDataToSend.append("name", formData.name);
-      formDataToSend.append("email", formData.email);
-      formDataToSend.append("message", formData.message);
-
-      const response = await fetch("https://formsubmit.co/ajax/c25eac6dcbb3f957d4058bcdd6776985", {
-        method: "POST",
-        body: formDataToSend,
-      });
-      
-      const result = await response.json();
-      if (response.ok && (result.success === "true" || result.success === true)) {
-        setSubmitStatus("success");
-        setFormData({ name: "", email: "", message: "" });
-        setTimeout(() => setSubmitStatus(null), 4000);
-      } else {
-        alert(result.message || "Something went wrong. Please try again.");
-      }
+      await submitMessage(formData);
+      setSubmitStatus("success");
+      setFormData({ name: "", email: "", message: "" });
+      setTimeout(() => setSubmitStatus(null), 5000);
     } catch (error) {
       console.error(error);
-      alert("Error sending message. Please check your internet connection.");
+      setSubmitStatus("error");
     } finally {
       setIsSubmitting(false);
     }
@@ -72,6 +59,13 @@ function Contact() {
               <div>
                 <h3>Message Sent!</h3>
                 <p>Thank you. I'll get back to you shortly.</p>
+              </div>
+            </div>
+          ) : submitStatus === "error" ? (
+            <div className={styles.successMessage} role="alert">
+              <div>
+                <h3>Message not sent</h3>
+                <p>Please try again later or contact me through LinkedIn.</p>
               </div>
             </div>
           ) : (

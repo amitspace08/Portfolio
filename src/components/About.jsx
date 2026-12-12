@@ -17,9 +17,11 @@ function About() {
         </h2>
         
         <p className={styles.description}>
-          I'm a passionate Full Stack Developer who loves building
-          web applications that solve real-world problems.
-          I enjoy turning ideas into reality using modern technologies.
+          I’m a Full-Stack Developer and Electronics and Communication
+          Engineering undergraduate at NIT Delhi. I build end-to-end web
+          applications, real-time dashboards, REST APIs, and AI/ML-integrated
+          backends. I’ve solved 200+ LeetCode problems and enjoy applying
+          software to real-world challenges.
         </p>
 
         <div className={styles.card}>

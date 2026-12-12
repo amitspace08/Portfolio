@@ -4,73 +4,55 @@ import { FaGraduationCap, FaBriefcase, FaLaptopCode } from "react-icons/fa";
 function Education() {
   return (
     <section id="experience" className={styles.education}>
-
-      <h2>
-        <span>•</span> Education & Experience
-      </h2>
-
+      <h2><span>•</span> Education & Experience</h2>
       <div className={styles.timeline}>
-
-        {/* Item 1: Research Intern */}
         <div className={styles.item}>
-          <div className={styles.icon}>
-            <FaBriefcase />
-          </div>
+          <div className={styles.icon}><FaBriefcase /></div>
           <div className={styles.content}>
-            <h4>LUSIP Summer Internship | 2026</h4>
-            <h3>Research Intern</h3>
-            <p className={styles.institution}>The LNM Institute of Information Technology (LNMIIT), Jaipur</p>
+            <h4>Jun 2026 – Present</h4>
+            <h3>Research & Development Intern</h3>
+            <p className={styles.institution}>LNM Institute of Information Technology (LNMIIT), Jaipur</p>
             <ul className={styles.bullets}>
-              <li>Worked on a faculty-guided research project.</li>
-              <li>Applied technical and problem-solving skills to develop practical solutions.</li>
-              <li>Collaborated with mentors and presented project outcomes.</li>
+              <li>Developed TrustNet, an AI-enabled emergency response platform with real-time threat detection.</li>
+              <li>Built intelligent threat-detection and automated emergency-routing workflows, reducing simulated dispatch latency by 25%.</li>
+              <li>Collaborated with a cross-functional research team to improve reliability, responsiveness, and scalability using Agile practices.</li>
             </ul>
           </div>
         </div>
-
-        {/* Item 2: B.Tech */}
         <div className={styles.item}>
-          <div className={styles.icon}>
-            <FaGraduationCap />
-          </div>
+          <div className={styles.icon}><FaLaptopCode /></div>
           <div className={styles.content}>
-            <h4>2023 - 2027</h4>
-            <h3>B.Tech in Electronics & Communication Engineering</h3>
-            <p className={styles.institution}>NIT Delhi</p>
-          </div>
-        </div>
-
-        {/* Item 3: Workshop Participant */}
-        <div className={styles.item}>
-          <div className={styles.icon}>
-            <FaLaptopCode />
-          </div>
-          <div className={styles.content}>
-            <h4>IIT Roorkee | 2026</h4>
-            <h3>Workshop Participant</h3>
-            <p className={styles.institution}>Indian Institute of Technology (IIT) Roorkee</p>
+            <h4>Jul 2026</h4>
+            <h3>Technical Workshop Participant – AI/ML & Software Development</h3>
+            <p className={styles.institution}>Led by an IIT Roorkee Professor</p>
             <ul className={styles.bullets}>
-              <li>Attended a technical workshop with hands-on learning and expert sessions.</li>
-              <li>Enhanced practical knowledge, problem-solving, and teamwork skills.</li>
-              <li>Successfully completed the workshop and earned a participation certificate.</li>
+              <li>Built AI/ML projects including a Heart Disease Prediction system.</li>
+              <li>Practiced data preprocessing, model development, evaluation, and end-to-end software development.</li>
             </ul>
           </div>
         </div>
-
-        {/* Item 4: 12th */}
         <div className={styles.item}>
-          <div className={styles.icon}>
-            <FaGraduationCap />
-          </div>
+          <div className={styles.icon}><FaGraduationCap /></div>
           <div className={styles.content}>
-            <h4>2021 - 2023</h4>
-            <h3>Intermediate (12th)</h3>
-            <p className={styles.institution}>CBSE Board</p>
+            <h4>Aug 2024 – May 2028</h4>
+            <h3>Bachelor of Technology, Electronics & Communication Engineering</h3>
+            <p className={styles.institution}>National Institute of Technology (NIT) Delhi</p>
           </div>
         </div>
-
+        <div className={styles.item}>
+          <div className={styles.icon}><FaLaptopCode /></div>
+          <div className={styles.content}>
+            <h4>Achievements</h4>
+            <h3>Certifications & Activities</h3>
+            <ul className={styles.bullets}>
+              <li>Advanced Diploma in Computer Applications (ADCA), June 2022 – May 2023.</li>
+              <li>Solved 200+ LeetCode problems, with a focus on Data Structures and Algorithms.</li>
+              <li>Two-time runner-up at the NIT Delhi ZEAL Cricket Tournament; represented NIT Delhi in inter-college competitions.</li>
+              <li>Active participant in hackathons and collaborative software projects.</li>
+            </ul>
+          </div>
+        </div>
       </div>
-
     </section>
   );
 }
